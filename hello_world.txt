@@ -1,3 +1,16 @@
 
 Test 2nd line August 8, 2026
 Test 3rd line August 15, 2026
+
+Steps:
+
+1. Make SSH folder and key:
+ssh-keygen -t ed25519, ssh-keygen 
+-t ed25519 -C "email"
+
+2. Copy ssh key using notepad++.
+
+3. Add SSH key in github profile>settings>SSH and GPG keys.
+
+4. Clone repository.
+ 
