@@ -1,6 +1,5 @@
 .main-sec{
     text-align: center;
-
 }
 
 .main-head {
@@ -10,4 +9,16 @@
 
 .text-wrap h2{
     font-style: italic;
+}
+
+.headers {
+    text-align: center;
+}
+
+.blog {
+    text-align: center;
+}
+
+.lists {
+    margin-left: 48%;    
 }
